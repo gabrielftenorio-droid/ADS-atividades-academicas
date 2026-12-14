@@ -1,0 +1,36 @@
+<article class="card-disciplina">
+  <div class="cabecalho-card">
+    <h3>{{ nome }}</h3>
+
+    <span
+      class="situacao"
+      [class.aprovada]="aprovada"
+      [class.cursando]="!aprovada">
+      {{ aprovada ? 'Aprovada' : 'Cursando' }}
+    </span>
+  </div>
+
+  <div *ngIf="!aprovada">
+    <div class="informacoes-progresso">
+      <span>Progresso da disciplina</span>
+      <strong>{{ progresso }}%</strong>
+    </div>
+
+    <div class="barra-progresso">
+      <div
+        class="progresso-atual"
+        [style.width.%]="progresso">
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="aprovada" class="progresso-concluido">
+    <span>Progresso da disciplina</span>
+    <strong>{{ progresso }}%</strong>
+  </div>
+
+  <div *ngIf="aprovada && pontuacao !== null" class="pontuacao-disciplina">
+    <span>Pontuação obtida</span>
+    <strong>{{ pontuacao }}/100</strong>
+  </div>
+</article>

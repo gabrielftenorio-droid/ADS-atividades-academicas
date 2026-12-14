@@ -1,0 +1,99 @@
+.card-disciplina {
+  padding: 22px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.cabecalho-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cabecalho-card h3 {
+  margin: 0;
+  color: #172554;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.situacao {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.situacao.aprovada {
+  color: #166534;
+  background-color: #dcfce7;
+}
+
+.situacao.cursando {
+  color: #1d4ed8;
+  background-color: #dbeafe;
+}
+
+.informacoes-progresso {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0 9px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.informacoes-progresso strong {
+  color: #2563eb;
+}
+
+.barra-progresso {
+  height: 9px;
+  overflow: hidden;
+  background-color: #e2e8f0;
+  border-radius: 20px;
+}
+
+.progresso-atual {
+  height: 100%;
+  background-color: #2563eb;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.progresso-concluido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.progresso-concluido strong {
+  color: #15803d;
+}
+
+.pontuacao-disciplina {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.pontuacao-disciplina strong {
+  color: #2563eb;
+  font-size: 14px;
+}

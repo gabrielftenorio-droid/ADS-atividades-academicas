@@ -1,0 +1,116 @@
+<section class="pagina-inicio">
+
+  <div class="boas-vindas">
+    <h2>Minha trajetória acadêmica</h2>
+
+    <p>
+      Acompanhe sua evolução durante a graduação em
+      Análise e Desenvolvimento de Sistemas.
+    </p>
+
+    <span>Período acadêmico: {{ periodo }}</span>
+  </div>
+
+  <section class="resumo">
+
+    <article class="card-resumo">
+      <h3>Disciplinas aprovadas</h3>
+      <p class="numero">{{ totalAprovadas }}</p>
+      <span>Disciplinas concluídas</span>
+    </article>
+
+    <article class="card-resumo">
+      <h3>Em andamento</h3>
+      <p class="numero">{{ totalEmAndamento }}</p>
+      <span>Disciplinas em curso</span>
+    </article>
+
+    <article class="card-resumo">
+      <h3>Total de disciplinas</h3>
+      <p class="numero">{{ totalDisciplinas }}</p>
+      <span>Registradas na graduação</span>
+    </article>
+
+  </section>
+
+  <section class="progresso-geral">
+
+    <div class="cabecalho-progresso">
+      <div>
+        <h2>Progresso médio das disciplinas</h2>
+        <p>Média de conclusão das disciplinas em andamento</p>
+      </div>
+
+      <strong>{{ progressoMedio }}%</strong>
+    </div>
+
+    <div class="barra-geral">
+      <div
+        class="barra-geral-atual"
+        [style.width.%]="progressoMedio">
+      </div>
+    </div>
+
+  </section>
+
+  <section class="secao-disciplinas">
+
+    <div class="titulo-secao">
+      <h2>Disciplinas em andamento</h2>
+      <span>{{ totalEmAndamento }} disciplinas</span>
+    </div>
+
+    <div class="lista-disciplinas">
+
+      <app-disciplina
+        *ngFor="let disciplina of disciplinasEmAndamento"
+        [nome]="disciplina.nome"
+        [progresso]="disciplina.progresso"
+        [aprovada]="false">
+      </app-disciplina>
+
+    </div>
+
+  </section>
+
+  <section class="secao-disciplinas">
+
+    <div class="titulo-secao">
+      <h2>Disciplinas aprovadas</h2>
+      <span>{{ totalAprovadas }} disciplinas</span>
+    </div>
+
+    <div class="lista-disciplinas">
+
+      <app-disciplina
+        *ngFor="let disciplina of disciplinasAprovadasExibidas"
+        [nome]="disciplina"
+        [progresso]="100"
+        [aprovada]="true"
+        [pontuacao]="disciplina === 'Green IT' ? 96 : disciplina === 'Computação em Nuvem' ? 93 : null">
+      </app-disciplina>
+
+    </div>
+
+    <div class="controle-disciplinas">
+      <button
+        type="button"
+        (click)="alternarDisciplinasAprovadas()">
+        {{ mostrarTodasAprovadas ? 'Mostrar menos' : 'Ver todas as disciplinas' }}
+      </button>
+    </div>
+
+  </section>
+
+  <section class="apresentacao">
+    <h2>Minha evolução na graduação</h2>
+
+    <p>
+      Este painel reúne as disciplinas concluídas e aquelas que ainda
+      estão em andamento, permitindo acompanhar a evolução acadêmica
+      e visualizar o progresso ao longo do curso de Análise e
+      Desenvolvimento de Sistemas.
+    </p>
+  </section>
+
+</section>

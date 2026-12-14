@@ -1,0 +1,52 @@
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+  background-color: #172554;
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.identidade h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.identidade p {
+  margin: 6px 0 0;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.navegacao {
+  display: flex;
+  gap: 24px;
+}
+
+.navegacao a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.navegacao a:hover,
+.navegacao a.ativo {
+  color: #60a5fa;
+}
+
+@media (max-width: 600px) {
+  .cabecalho {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 22px 6%;
+  }
+
+  .navegacao {
+    gap: 18px;
+  }
+}
