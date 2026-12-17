@@ -1,10 +1,12 @@
 # Atividades Acadêmicas — Análise e Desenvolvimento de Sistemas
 
-Este repositório reúne atividades práticas e projetos selecionados que desenvolvi durante minha graduação em **Análise e Desenvolvimento de Sistemas**.
+Este repositório reúne atividades práticas e projetos selecionados que desenvolvi durante minha graduação em **Análise e Desenvolvimento de Sistemas (ADS)**.
 
-A organização por áreas foi criada para registrar minha evolução ao longo do curso e facilitar a consulta aos diferentes conteúdos que venho estudando, desde programação e banco de dados até modelagem de sistemas, computação em nuvem e desenvolvimento web.
+A organização por áreas foi criada para registrar minha evolução ao longo do curso e facilitar a consulta aos conteúdos estudados, desde lógica de programação, estruturas de dados e orientação a objetos até banco de dados, testes de software, frameworks e computação em nuvem.
 
-Os projetos foram mantidos próximos das versões desenvolvidas nas disciplinas. Quando necessário, foram realizados apenas ajustes para organização, execução ou documentação no GitHub.
+Os projetos foram mantidos próximos das versões desenvolvidas nas disciplinas, com ajustes pontuais apenas para organização, execução ou documentação no GitHub.
+
+---
 
 ## Estrutura do repositório
 
@@ -20,126 +22,64 @@ ADS-atividades-academicas/
 └── sistemas-operacionais/
 ```
 
+---
+
 ## Áreas e atividades
 
+### Banco de Dados
+Atividades voltadas à modelagem relacional e ao desenvolvimento SQL (`banco-de-dados/`):
+* **Modelagem de Dados (`modelagem-de-dados/`):** Modelo Entidade-Relacionamento (MER), Diagrama Entidade-Relacionamento (DER), modelagem de sistema universitário e normalização (3FN e 4FN).
+* **Programação e Desenvolvimento de Banco de Dados (`programacao-e-desenvolvimento-de-banco-de-dados/`):** criação de tabelas, consultas SQL, manipulação de dados e constraints, junções e views, alterações de esquema, eventos, transações e controle de acesso/privilégios de usuários.
+
 ### Programação
-
-Atividades desenvolvidas durante disciplinas de programação, reunindo exercícios e projetos em diferentes linguagens.
-
-Entre os conteúdos presentes estão:
-
-- C;
-- Python;
-- Java;
-- JavaScript;
-- lógica de programação;
-- estruturas de repetição;
-- vetores e funções;
-- programação orientada a objetos;
-- tratamento de exceções;
-- manipulação e análise de dados.
+Exercícios e projetos práticos desenvolvidos ao longo das disciplinas de programação (`programacao/`):
+* **Python (`python/`):** lógica de programação, estruturas de repetição, funções, manipulação de dados e atividade de classificação Iris com Machine Learning.
+* **Java (`java/`):** Programação Orientada a Objetos, construtores, sobrecarga e arrays de objetos.
+* **C (`algoritmos-em-c/`):** programação estruturada, vetores, laços e funções.
+* **JavaScript e Angular (`Javascript/`):** programação orientada a eventos (Jokenpô em JS) e aplicação front-end **Painel Acadêmico** desenvolvida em Angular.
 
 ### Qualidade e Automação de Testes
-
-Atividades voltadas à validação de software, cobertura de código e execução automatizada de cenários de teste.
-
-Entre os conteúdos presentes estão:
-
-- grafo de fluxo de controle (GFC);
-- testes de caixa-branca e caminhos independentes;
-- estruturação e validação automatizada de casos de teste em Python.
-
-### Banco de Dados
-
-Atividades relacionadas aos fundamentos de banco de dados e modelagem.
-
-O conteúdo inclui:
-
-- modelo Entidade-Relacionamento;
-- Diagrama Entidade-Relacionamento;
-- modelagem de um sistema universitário;
-- SQL;
-- normalização;
-- 3FN e 4FN.
-
-### Engenharia e Modelagem
-
-Atividades relacionadas à análise e representação de sistemas.
-
-Entre os conteúdos trabalhados estão:
-
-- diagramas de caso de uso;
-- modelagem de processos;
-- BPMN;
-- UML;
-- modelagem orientada a objetos.
-
-### Sistemas Operacionais
-
-Atividades acadêmicas relacionadas aos conceitos estudados na disciplina de Sistemas Operacionais.
-
-### Computação em Nuvem
-
-Atividades desenvolvidas durante os estudos de fundamentos e conceitos relacionados à computação em nuvem.
+Atividades voltadas à validação de código e cobertura estrutural (`qualidade-e-automacao-de-testes/`):
+* **Teste de Fluxo de Controle — Função de Saque (`teste_saque.py`):** construção de grafo de fluxo de controle (GFC), análise de testes de caixa-branca, identificação de caminhos independentes e validação automatizada de cenários de teste em Python.
 
 ### Frameworks para Desenvolvimento
-
-Atividades práticas envolvendo ferramentas e frameworks utilizados durante a graduação, incluindo aplicações desenvolvidas em diferentes contextos.
+Aplicações práticas explorando frameworks em diferentes contextos (`frameworks-para-desenvolvimento/`):
+* **Calculadora de Salário com Flask (`02-calculadora-salario-flask/`):** aplicação web back-end desenvolvida em Python com Flask para cálculo salarial.
+* **Cadastro de Produtos Android (`01-android-cadastro-produtos/`):** projeto prático de cadastro desenvolvido em contexto mobile acadêmico.
 
 ### Desenvolvimento Web
+Atividades relacionadas à construção de aplicações web e integração entre interface e processamento (`desenvolvimento-web/`):
+* **Consulta de Signos com PHP e XML (`01-consulta-signos-php/`):** aplicação que identifica o signo correspondente à data de nascimento informada, utilizando formulário HTML, processamento em PHP, leitura de dados em XML, interface com Bootstrap/CSS e tratamento do intervalo de Capricórnio na virada de ano.
 
-Atividades relacionadas à construção de aplicações para Web e à integração entre interface, processamento e dados.
+### Engenharia e Modelagem
+Atividades de análise e representação de sistemas (`engenharia-e-modelagem/`):
+* Diagramas de casos de uso, modelagem de processos com BPMN, diagramas UML e modelagem orientada a objetos (`sistema-cinema/`).
 
-#### Consulta de Signos com PHP e XML
+### Computação em Nuvem
+Práticas envolvendo fundamentos de infraestrutura e serviços em nuvem (`computacao-em-nuvem/`):
+* Simulação com CloudSim, banco de dados em nuvem, SaaS e colaboração, e conceitos de segurança e HTTPS.
 
-Aplicação desenvolvida para identificar o signo correspondente à data de nascimento informada pelo usuário.
+### Sistemas Operacionais
+Atividades acadêmicas relacionadas aos fundamentos e funcionamento de sistemas operacionais (`sistemas-operacionais/`).
 
-O projeto utiliza formulário HTML, processamento com PHP, dados armazenados em XML e uma interface construída com Bootstrap e CSS.
-
-Durante a implementação também foi necessário trabalhar com comparação de datas e tratar o intervalo de Capricórnio, que atravessa a mudança entre dezembro e janeiro.
-
-**Tecnologias utilizadas:** HTML, PHP, XML, CSS, Bootstrap e XAMPP.
-
-📁 `desenvolvimento-web/01-consulta-signos-php`
+---
 
 ## Objetivo do repositório
 
-Além de armazenar atividades da faculdade, este repositório funciona como um registro da minha evolução durante a graduação.
+Além de armazenar entregas da graduação, este repositório funciona como registro contínuo da minha evolução técnica durante o curso de ADS. Projetos que recebem evolução independente mais aprofundada são mantidos em repositórios próprios, como o [Clínica Vida+](https://github.com/gabrielftenorio-droid/clinica-vida-plus).
 
-A proposta não é transformar todas as atividades acadêmicas em projetos independentes, mas selecionar e organizar trabalhos que representem os conhecimentos praticados em cada etapa do curso.
-
-Projetos que recebem uma evolução maior podem ser desenvolvidos posteriormente em repositórios próprios.
+---
 
 ## Tecnologias e conteúdos presentes
 
-Ao longo das atividades deste repositório são utilizados ou estudados conteúdos relacionados a:
+* **Linguagens:** Python, Java, C, JavaScript, PHP e SQL
+* **Banco de Dados:** SQLite, MySQL, modelagem MER/DER e normalização
+* **Web e Frameworks:** HTML, CSS, Bootstrap, XML, Flask e Angular
+* **Engenharia, Qualidade e Ferramentas:** UML, BPMN, testes de fluxo de controle, Git e GitHub
 
-- Python
-- Java
-- JavaScript
-- C
-- PHP
-- HTML
-- CSS
-- SQL
-- SQLite
-- XML
-- Bootstrap
-- Git e GitHub
-- Programação Orientada a Objetos
-- Qualidade e Automação de Testes
-- Banco de Dados
-- UML e BPMN
-- Sistemas Operacionais
-- Computação em Nuvem
-
-## Sobre
-
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e utilizo este repositório para organizar parte das atividades práticas desenvolvidas durante minha formação.
-
-Meu foco atual de estudos está principalmente em **programação e desenvolvimento back-end com Python**, enquanto continuo ampliando meus conhecimentos nas demais áreas abordadas durante a graduação.
+---
 
 ## Autor
 
 **Gabriel Fernandes Tenório**  
-Análise e Desenvolvimento de Sistemas
+Estudante de Análise e Desenvolvimento de Sistemas
